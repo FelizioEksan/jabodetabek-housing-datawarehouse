@@ -1,0 +1,25 @@
+name: jabodetabek_dw
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.9
+  - pandas=2.2.2
+  - numpy=1.26.4
+  - matplotlib=3.9.0
+  - seaborn=0.13.2
+  - scikit-learn=1.5.0
+  - sqlite
+  - jupyter
+  - notebook
+  - ipykernel
+  - openpyxl
+  - pyyaml
+  - tqdm
+  - pip
+
+  - pip:
+      - sqlalchemy==2.0.30
+      - notebook-as-pdf==0.5.0
+      - jupyterthemes==0.20.0
